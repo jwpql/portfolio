@@ -1,0 +1,41 @@
+{
+  "files": {
+    "main.css": "/portfolio/static/css/main.1e969286.css",
+    "main.js": "/portfolio/static/js/main.4a408fb5.js",
+    "static/js/453.635f5f07.chunk.js": "/portfolio/static/js/453.635f5f07.chunk.js",
+    "static/media/ss5.png": "/portfolio/static/media/ss5.096fb0c525af6bae7d05.png",
+    "static/media/ss4.png": "/portfolio/static/media/ss4.be105f1e1f85c2dffdc0.png",
+    "static/media/el3.png": "/portfolio/static/media/el3.24e8c2c31cd7360892a3.png",
+    "static/media/el1.png": "/portfolio/static/media/el1.ca6dfd0c73f18f4c826c.png",
+    "static/media/ss3.png": "/portfolio/static/media/ss3.eee3c181b6eaf85b7d49.png",
+    "static/media/ss2.png": "/portfolio/static/media/ss2.f054ea284c689c084489.png",
+    "static/media/el6.png": "/portfolio/static/media/el6.ced729614a27846aeab7.png",
+    "static/media/el2.png": "/portfolio/static/media/el2.f04b86c3d8ac9264dbd1.png",
+    "static/media/vn3.png": "/portfolio/static/media/vn3.2c385c3f67d8a1054e8c.png",
+    "static/media/rmp5.png": "/portfolio/static/media/rmp5.3850beee408f181279d3.png",
+    "static/media/ss1.png": "/portfolio/static/media/ss1.b536dee5d8dccdd8a5ca.png",
+    "static/media/vn2.png": "/portfolio/static/media/vn2.681cd7ac3f9b20334949.png",
+    "static/media/vn1.png": "/portfolio/static/media/vn1.4fb03f0a5f5337a396fb.png",
+    "static/media/el5.png": "/portfolio/static/media/el5.ded47bc812be40c3b095.png",
+    "static/media/vn.png": "/portfolio/static/media/vn.08a882282da10c13d98d.png",
+    "static/media/rmp2.png": "/portfolio/static/media/rmp2.534cf9e78d4dcdecc6e5.png",
+    "static/media/ss.png": "/portfolio/static/media/ss.323e011ef0a7ff6cd7bf.png",
+    "static/media/rmp1.png": "/portfolio/static/media/rmp1.28816a398f8e8b65164f.png",
+    "static/media/el7.png": "/portfolio/static/media/el7.4be94ee7ceb2e4fd9f5b.png",
+    "static/media/el4.png": "/portfolio/static/media/el4.984432ba532942b294e9.png",
+    "static/media/extra life carousel.jpg": "/portfolio/static/media/extra life carousel.c1fea2eaee0d060ab466.jpg",
+    "static/media/rmp4.jpg": "/portfolio/static/media/rmp4.89f5fb2352ec4d8ee245.jpg",
+    "static/media/rmp3.jpg": "/portfolio/static/media/rmp3.b874084ea1f2c15efec0.jpg",
+    "static/media/rmp.png": "/portfolio/static/media/rmp.f6d4d15cc56b4feeea39.png",
+    "static/media/pw1.png": "/portfolio/static/media/pw1.8137da86c1ec6e9d2506.png",
+    "static/media/pfp.png": "/portfolio/static/media/pfp.6d6da85dfc1e3f047085.png",
+    "index.html": "/portfolio/index.html",
+    "main.1e969286.css.map": "/portfolio/static/css/main.1e969286.css.map",
+    "main.4a408fb5.js.map": "/portfolio/static/js/main.4a408fb5.js.map",
+    "453.635f5f07.chunk.js.map": "/portfolio/static/js/453.635f5f07.chunk.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.1e969286.css",
+    "static/js/main.4a408fb5.js"
+  ]
+}
